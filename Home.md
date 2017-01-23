@@ -61,7 +61,7 @@ POST v0.1/api/getrss/"id"
 
 ### Delete RSS feed from server
 
-PUT v0.1/api/delete/"id"
+Delete v0.1/api/delete/"id"
 
 ##### Requested
 
