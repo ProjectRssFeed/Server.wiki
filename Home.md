@@ -5,7 +5,7 @@
 
 ### Add RSS feed to server
 
-POST v0.1/api/addrss
+PUT v0.1/api/addrss
 
 ##### Requested
 
@@ -58,3 +58,15 @@ POST v0.1/api/getrss/"id"
         "Description": "description"
       }
     ]
+
+### Delete RSS feed from server
+
+PUT v0.1/api/delete/"id"
+
+##### Requested
+
+    No body
+
+##### Returned
+
+    No content, just HTTP 200 OK
