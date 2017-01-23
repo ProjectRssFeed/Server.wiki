@@ -19,7 +19,7 @@ POST v0.1/api/addrss
 
 ### Request RSS list
 
-POST v0.1/api/getlist
+POST v0.1/api/getrss
 
 ##### Requested
 
@@ -35,5 +35,26 @@ POST v0.1/api/getlist
       {
         "id": 2,
         "rsslink": "link"
+      }
+    ]
+
+### Request RSS data
+
+POST v0.1/api/getrss/"id"
+
+##### Requested
+
+    No body
+
+##### Returned
+
+    [
+      {
+        "Title": "title",
+        "Description": "description"
+       },
+      {
+        "Title": "title",
+        "Description": "description"
       }
     ]
