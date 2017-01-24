@@ -29,12 +29,14 @@ GET v0.1/api/getrss
 
     [
       {
-        "id": 1,
-        "rsslink": "link"
+        "Id": 1,
+        "Title": "title",
+        "Description": "description"
        },
       {
         "id": 2,
-        "rsslink": "link"
+        "Title": "title",
+        "Description": "description"
       }
     ]
 
@@ -51,7 +53,8 @@ GET v0.1/api/getrss/"id"
     [
       {
         "Title": "title",
-        "Description": "description"
+        "Description": "description",
+        "Link": "link",
        },
       {
         "Title": "title",
