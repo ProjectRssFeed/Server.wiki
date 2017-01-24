@@ -5,7 +5,7 @@
 
 ### Add RSS feed to server
 
-POST v0.1/addrss
+POST v0.1/rss
 
 ##### Requested
 
@@ -19,7 +19,7 @@ POST v0.1/addrss
 
 ### Request RSS list
 
-GET v0.1/getrss
+GET v0.1/rss
 
 ##### Requested
 
@@ -42,7 +42,7 @@ GET v0.1/getrss
 
 ### Request RSS data
 
-GET v0.1/getrss/"id"
+GET v0.1/rss/"id"
 
 ##### Requested
 
@@ -65,7 +65,7 @@ GET v0.1/getrss/"id"
 
 ### Delete RSS feed from server
 
-DELETE v0.1/delete/"id"
+DELETE v0.1/rss/"id"
 
 ##### Requested
 
