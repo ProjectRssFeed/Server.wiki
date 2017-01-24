@@ -54,11 +54,12 @@ GET v0.1/api/getrss/"id"
       {
         "Title": "title",
         "Description": "description",
-        "Link": "link",
+        "Link": "link"
        },
       {
         "Title": "title",
-        "Description": "description"
+        "Description": "description",
+        "Link": "link"
       }
     ]
 
